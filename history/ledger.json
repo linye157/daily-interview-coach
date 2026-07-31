@@ -1,0 +1,40 @@
+{
+  "_说明": "去重台账。每次 cron 运行后必须回写：追加当天已出的力扣题号、面试题主题指纹。严禁重复。",
+  "leetcode_pool": "hot100",
+  "leetcode_done": [
+    206,
+    215
+  ],
+  "interview_topics_done": {
+    "breakout": [
+      "MLP-Mixer(TimeMixer++)vs注意力在短时序上的取舍与表征瓶颈(八股)",
+      "时序案例检索向量库选型Qdrant filtered ANN(选型)",
+      "LLM证据融合防幻觉护栏:确定性决策+结构化引用+一致性降级(技术难点)",
+      "实时链路分层响应与可降级设计+Trace可观测(工程优化)",
+      "结合Kimi K3开源巨模型反思专用感知模型不可替代与私有化部署(时事)"
+    ],
+    "aixloc": [
+      "翻译vs裁判解码参数(temperature/top-p)差异与可复现(八股)",
+      "翻译与评测模型解耦:同源偏差/成本吞吐/可演进(选型)",
+      "MQM误差标注→离散分档→门闸融合评分聚合机制(技术难点)",
+      "LQA像素宽度零成本本地判灯与压缩重跑闭环(工程优化)",
+      "结合Claude Opus 5反思裁判换新需校准回归保口径纵向可比(时事)"
+    ]
+  },
+  "runs": [
+    {
+      "date": "2026-07-31",
+      "leetcode": [
+        206,
+        215
+      ],
+      "sub_doc_token": "VUPhdjMtvo20d3xHsJIc18T8n8e",
+      "sub_doc_url": "https://zcnpq5kn2pf7.feishu.cn/wiki/X4XDw2i7HidbV0klSDLcxkKXn9e",
+      "news_refs": [
+        "Anthropic发布Claude Opus 5",
+        "开源巨模型密集发布(Kimi K3约2.8万亿参数agentic coding)"
+      ],
+      "_note": "昨晚两次试跑的文档已删,其力扣题(1/3/20/146)与对应面试主题已从去重台账移除,以便后续文档重新出现;仅保留现存07-31文档的指纹。"
+    }
+  ]
+}

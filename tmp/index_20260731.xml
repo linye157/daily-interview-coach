@@ -1,0 +1,1 @@
+<p><b>2026-07-31</b> · <cite type="doc" doc-id="TuJRdY49WoIRlQxuBCycXJvHnlh"></cite> · 知识点小结：时序向量检索(embedding+余弦粗召回/DTW精排)与数据泄漏1-NN排查；代价敏感三法(阈值移动/类别加权/重采样)选型与不平衡评测(PR-AUC+代价最优阈值)；结合Claude Opus 5/GPT-5.6分层模型反思专用感知模型不可替代；TM召回(fuzzy vs 语义)与Gemini Batch降本；fix↔re-QA收敛控制；QA标注转SFT/DPO偏好数据；LLM-as-judge根本局限。力扣：146 LRU缓存(2分)、20 有效的括号(1分)。</p>

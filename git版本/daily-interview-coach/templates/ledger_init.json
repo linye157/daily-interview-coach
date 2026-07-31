@@ -1,0 +1,10 @@
+{
+  "_说明": "去重台账空白初始模板。首次部署时复制为 <工作目录>/history/ledger.json。每次 cron 运行后回写：追加已出力扣题号、面试主题指纹、run 记录。严禁重复。",
+  "leetcode_pool": "hot100",
+  "leetcode_done": [],
+  "interview_topics_done": {
+    "A": [],
+    "B": []
+  },
+  "runs": []
+}
